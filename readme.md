@@ -1,11 +1,15 @@
 [`dotnet new` templates](https://github.com/dotnet/templating/wiki/%22Runnable-Project%22-Templates) for NServiceBus.
 
 
-## Documentation
+## Templates
 
- * [NServiceBus Windows Service](https://docs.particular.net/nservicebus/dotnet-templates#nservicebus-windows-service)
- * [ServiceControl Transport Adapter Windows Service](https://docs.particular.net/nservicebus/dotnet-templates#servicecontrol-transport-adapter-windows-service)
- * [NServiceBus Docker Container](https://docs.particular.net/nservicebus/dotnet-templates#nservicebus-docker-container)
+| Template | Short name | Documentation |
+|-|-|-|
+| NServiceBus Endpoint | `nsbendpoint` | [NServiceBus Endpoint](https://docs.particular.net/nservicebus/dotnet-templates#nservicebus-endpoint) |
+| NServiceBus Message Handler | `nsbhandler` | [NServiceBus Handler](https://docs.particular.net/nservicebus/dotnet-templates#nservicebus-handler) |
+| NServiceBus Saga | `nsbsaga` | [NServiceBus Saga](https://docs.particular.net/nservicebus/dotnet-templates#nservicebus-saga) |
+
+Windows Service and Docker hosting are options of the `nsbendpoint` template (`--hosting WindowsService` or `--hosting Docker`).
 
 
 ## Testing locally
