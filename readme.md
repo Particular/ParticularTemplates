@@ -3,11 +3,11 @@
 
 ## Templates
 
-| Template | Short name | Documentation |
-|-|-|-|
-| NServiceBus Endpoint | `nsbendpoint` | [NServiceBus Endpoint](https://docs.particular.net/nservicebus/dotnet-templates#nservicebus-endpoint) |
-| NServiceBus Message Handler | `nsbhandler` | [NServiceBus Handler](https://docs.particular.net/nservicebus/dotnet-templates#nservicebus-handler) |
-| NServiceBus Saga | `nsbsaga` | [NServiceBus Saga](https://docs.particular.net/nservicebus/dotnet-templates#nservicebus-saga) |
+| Template                     | Short name    | Documentation  |
+|------------------------------|---------------|----------------|
+| NServiceBus Endpoint         | `nsbendpoint` | [NServiceBus Endpoint](https://docs.particular.net/nservicebus/dotnet-templates#nservicebus-endpoint) |
+| NServiceBus Message Handler  | `nsbhandler`  | [NServiceBus Handler](https://docs.particular.net/nservicebus/dotnet-templates#nservicebus-handler) |
+| NServiceBus Saga             | `nsbsaga`     | [NServiceBus Saga](https://docs.particular.net/nservicebus/dotnet-templates#nservicebus-saga) |
 
 The `nsbendpoint` template creates a console application by default. [Windows Service](https://docs.particular.net/nservicebus/hosting/windows-service) and [Docker container](https://docs.particular.net/nservicebus/hosting/docker-host/) hosting are also available (`--hosting WindowsService` or `--hosting Docker`).
 
