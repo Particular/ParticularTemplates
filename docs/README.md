@@ -2,7 +2,7 @@
 
 ## About this repository
 
-This repository ships project templates for NServiceBus endpoints and ServiceControl transport adapters.
+This repository ships project templates for NServiceBus endpoints, message handlers, and sagas.
 
 - `src/` — implementation and tests
 - `.github/workflows/` — CI pipelines
